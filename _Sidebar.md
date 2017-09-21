@@ -1,0 +1,710 @@
+## Front End Development Certification
+
+### HTML5 and CSS
+
+* [Say Hello to HTML Elements Incomplete]()
+
+* [Headline with the h2 Element Incomplete]
+
+* [Inform with the Paragraph Element Incomplete]
+
+* [Uncomment HTML Incomplete]
+
+* Comment out HTML Incomplete
+
+* Fill in the Blank with Placeholder Text Incomplete
+
+* Delete HTML Elements Incomplete
+
+* Change the Color of Text Incomplete
+
+* Use CSS Selectors to Style Elements Incomplete
+
+* Use a CSS Class to Style an Element Incomplete
+
+* Style Multiple Elements with a CSS Class Incomplete
+
+* Change the Font Size of an Element Incomplete
+
+* Set the Font Family of an Element Incomplete
+
+* - Import a Google Font Incomplete
+
+* - Specify How Fonts Should Degrade Incomplete
+
+* Add Images to your Website Incomplete
+
+* Size your Images Incomplete
+
+* Add Borders Around your Elements Incomplete
+
+* Add Rounded Corners with a Border Radius Incomplete
+
+* Make Circular Images with a Border Radius Incomplete
+
+* Link to External Pages with Anchor Elements Incomplete
+
+* Nest an Anchor Element within a Paragraph Incomplete
+
+* Make Dead Links using the Hash Symbol Incomplete
+
+* Turn an Image into a Link Incomplete
+
+* Create a Bulleted Unordered List Incomplete
+
+* Create an Ordered List Incomplete
+
+* Create a Text Field Incomplete
+
+* Add Placeholder Text to a Text Field Incomplete
+
+* Create a Form Element Incomplete
+
+* Add a Submit Button to a Form Incomplete
+
+* Use HTML5 to Require a Field Incomplete
+
+* Create a Set of Radio Buttons Incomplete
+
+* Create a Set of Checkboxes Incomplete
+
+* Check Radio Buttons and Checkboxes by Default Incomplete
+
+* Nest Many Elements within a Single Div Element Incomplete
+
+* Give a Background Color to a Div Element Incomplete
+
+* Set the ID of an Element Incomplete
+
+* Use an ID Attribute to Style an Element Incomplete
+
+* Adjusting the Padding of an Element Incomplete
+
+* Adjust the Margin of an Element Incomplete
+
+* Add a Negative Margin to an Element Incomplete
+
+* Add Different Padding to Each Side of an Element Incomplete
+
+* Add Different Margins to Each Side of an Element Incomplete
+
+* Use Clockwise Notation to Specify the Padding of an Element Incomplete
+
+* Use Clockwise Notation to Specify the Margin of an Element Incomplete
+
+* Style the HTML Body Element Incomplete
+
+* Inherit Styles from the Body Element Incomplete
+
+* Prioritize One Style Over Another Incomplete
+
+* Override Styles in Subsequent CSS Incomplete
+
+* Override Class Declarations by Styling ID Attributes Incomplete
+
+* Override Class Declarations with Inline Styles Incomplete
+
+* Override All Other Styles by using Important Incomplete
+
+* Use Hex Code for Specific Colors Incomplete
+
+* Use Hex Code to Mix Colors Incomplete
+
+* Use Abbreviated Hex Code Incomplete
+
+* Use RGB values to Color Elements Incomplete
+
+* Use RGB to Mix Colors Incomplete
+
+
+### Responsive Design with Bootstrap
+
+* Use Responsive Design with Bootstrap Fluid Containers Incomplete
+
+* Make Images Mobile Responsive Incomplete
+
+* Center Text with Bootstrap Incomplete
+
+* Create a Bootstrap Button Incomplete
+
+* Create a Block Element Bootstrap Button Incomplete
+
+* Taste the Bootstrap Button Color Rainbow Incomplete
+
+* Call out Optional Actions with Button Info Incomplete
+
+* Warn your Users of a Dangerous Action Incomplete
+
+* Use the Bootstrap Grid to Put Elements Side By Side Incomplete
+
+* Ditch Custom CSS for Bootstrap Incomplete
+
+* Use Spans for Inline Elements Incomplete
+
+* Create a Custom Heading Incomplete
+
+* Add Font Awesome Icons to our Buttons Incomplete
+
+* Add Font Awesome Icons to all of our Buttons Incomplete
+
+* Responsively Style Radio Buttons Incomplete
+
+* Responsively Style Checkboxes Incomplete
+
+* Style Text Inputs as Form Controls Incomplete
+
+* Line up Form Elements Responsively with Bootstrap Incomplete
+
+* Create a Bootstrap Headline Incomplete
+
+* House our page within a Bootstrap Container Fluid Div Incomplete
+
+* Create a Bootstrap Row Incomplete
+
+* Split your Bootstrap Row Incomplete
+
+* Create Bootstrap Wells Incomplete
+
+* Add Elements within your Bootstrap Wells Incomplete
+
+* Apply the Default Bootstrap Button Style Incomplete
+
+* Create a Class to Target with jQuery Selectors Incomplete
+
+* Add ID Attributes to Bootstrap Elements Incomplete
+
+* Label Bootstrap Wells Incomplete
+
+* Give Each Element a Unique ID Incomplete
+
+* Label Bootstrap Buttons Incomplete
+
+* Use Comments to Clarify Code Incomplete
+
+
+### jQuery
+
+* Learn how Script Tags and Document Ready Work Incomplete
+
+* Target HTML Elements with Selectors Using jQuery Incomplete
+
+* Target Elements by Class Using jQuery Incomplete
+
+* Target Elements by ID Using jQuery Incomplete
+
+* Delete your jQuery Functions Incomplete
+
+* Target the same element with multiple jQuery Selectors Incomplete
+
+* Remove Classes from an element with jQuery Incomplete
+
+* Change the CSS of an Element Using jQuery Incomplete
+
+* Disable an Element Using jQuery Incomplete
+
+* Change Text Inside an Element Using jQuery Incomplete
+
+* Remove an Element Using jQuery Incomplete
+
+* Use appendTo to Move Elements with jQuery Incomplete
+
+* Clone an Element Using jQuery Incomplete
+
+* Target the Parent of an Element Using jQuery Incomplete
+
+* Target the Children of an Element Using jQuery Incomplete
+
+* Target a Specific Child of an Element Using jQuery Incomplete
+
+* Target Even Numbered Elements Using jQuery Incomplete
+
+* Use jQuery to Modify the Entire Page Incomplete
+
+
+### Basic Front End Development Projects
+
+* Get Set for our Front End Development Projects Incomplete
+
+* Build a Tribute Page Incomplete   *
+
+* Build a Personal Portfolio Webpage Incomplete   *
+
+
+### Basic JavaScript
+
+* Comment your JavaScript Code Incomplete
+
+* Declare JavaScript Variables Incomplete
+
+* Storing Values with the Assignment Operator Incomplete
+
+* Initializing Variables with the Assignment Operator Incomplete
+
+* Understanding Uninitialized Variables Incomplete
+
+* Understanding Case Sensitivity in Variables Incomplete
+
+* Add Two Numbers with JavaScript Incomplete
+
+* Subtract One Number from Another with JavaScript Incomplete
+
+* Multiply Two Numbers with JavaScript Incomplete
+
+* Divide One Number by Another with JavaScript Incomplete
+
+* Increment a Number with JavaScript Incomplete
+
+* Decrement a Number with JavaScript Incomplete
+
+* Create Decimal Numbers with JavaScript Incomplete
+
+* Multiply Two Decimals with JavaScript Incomplete
+
+* Divide one Decimal by Another with JavaScript Incomplete
+
+* Finding a Remainder in JavaScript Incomplete
+
+* Compound Assignment With Augmented Addition Incomplete
+
+* Compound Assignment With Augmented Subtraction Incomplete
+
+* Compound Assignment With Augmented Multiplication Incomplete
+
+* Compound Assignment With Augmented Division Incomplete
+
+* Convert Celsius to Fahrenheit Incomplete
+
+* Declare String Variables Incomplete
+
+* Escaping Literal Quotes in Strings Incomplete
+
+* Quoting Strings with Single Quotes Incomplete
+
+* Escape Sequences in Strings Incomplete
+
+* Concatenating Strings with Plus Operator Incomplete
+
+* Concatenating Strings with the Plus Equals Operator Incomplete
+
+* Constructing Strings with Variables Incomplete
+
+* Appending Variables to Strings Incomplete
+
+* Find the Length of a String Incomplete
+
+* Use Bracket Notation to Find the First Character in a String Incomplete
+
+* Understand String Immutability Incomplete
+
+* Use Bracket Notation to Find the Nth Character in a String Incomplete
+
+* Use Bracket Notation to Find the Last Character in a String Incomplete
+
+* Use Bracket Notation to Find the Nth-to-Last Character in a String Incomplete
+
+* Word Blanks Incomplete
+
+* Store Multiple Values in one Variable using JavaScript Arrays Incomplete
+
+* Nest one Array within Another Array Incomplete
+
+* Access Array Data with Indexes Incomplete
+
+* Modify Array Data With Indexes Incomplete
+
+* Access Multi-Dimensional Arrays With Indexes Incomplete
+
+* Manipulate Arrays With push() Incomplete
+
+* Manipulate Arrays With pop() Incomplete
+
+* Manipulate Arrays With shift() Incomplete
+
+* Manipulate Arrays With unshift() Incomplete
+
+* Shopping List Incomplete
+
+* Write Reusable JavaScript with Functions Incomplete
+
+* Passing Values to Functions with Arguments Incomplete
+
+* Global Scope and Functions Incomplete
+
+* Local Scope and Functions Incomplete
+
+* Global vs. Local Scope in Functions Incomplete
+
+* Return a Value from a Function with Return Incomplete
+
+* Assignment with a Returned Value Incomplete
+
+* Stand in Line Incomplete
+
+* Understanding Boolean Values Incomplete
+
+* Use Conditional Logic with If Statements Incomplete
+
+* Comparison with the Equality Operator Incomplete
+
+* Comparison with the Strict Equality Operator Incomplete
+
+* Comparison with the Inequality Operator Incomplete
+
+* Comparison with the Strict Inequality Operator Incomplete
+
+* Comparison with the Greater Than Operator Incomplete
+
+* Comparison with the Greater Than Or Equal To Operator Incomplete
+
+* Comparison with the Less Than Operator Incomplete
+
+* Comparison with the Less Than Or Equal To Operator Incomplete
+
+* Comparisons with the Logical And Operator Incomplete
+
+* Comparisons with the Logical Or Operator Incomplete
+
+* Introducing Else Statements Incomplete
+
+* Introducing Else If Statements Incomplete
+
+* Logical Order in If Else Statements Incomplete
+
+* Chaining If Else Statements Incomplete
+
+* Golf Code Incomplete
+
+* Selecting from many options with Switch Statements Incomplete
+
+* Adding a default option in Switch statements Incomplete
+
+* Multiple Identical Options in Switch Statements Incomplete
+
+* Replacing If Else Chains with Switch Incomplete
+
+* Returning Boolean Values from Functions Incomplete
+
+* Return Early Pattern for Functions Incomplete
+
+* Counting Cards Incomplete
+
+* Build JavaScript Objects Incomplete
+
+* Accessing Objects Properties with the Dot Operator Incomplete
+
+* Accessing Objects Properties with Bracket Notation Incomplete
+
+* Accessing Objects Properties with Variables Incomplete
+
+* Updating Object Properties Incomplete
+
+* Add New Properties to a JavaScript Object Incomplete
+
+* Delete Properties from a JavaScript Object Incomplete
+
+* Using Objects for Lookups Incomplete
+
+* Testing Objects for Properties Incomplete
+
+* Manipulating Complex Objects Incomplete
+
+* Accessing Nested Objects Incomplete
+
+* Accessing Nested Arrays Incomplete
+
+* Iterate with JavaScript For Loops Incomplete
+
+* Iterate Odd Numbers With a For Loop Incomplete
+
+* Count Backwards With a For Loop Incomplete
+
+* Iterate Through an Array with a For Loop Incomplete
+
+* Nesting For Loops Incomplete
+
+* Iterate with JavaScript While Loops Incomplete
+
+* Profile Lookup Incomplete
+
+* Generate Random Fractions with JavaScript Incomplete
+
+* Generate Random Whole Numbers with JavaScript Incomplete
+
+* Generate Random Whole Numbers within a Range Incomplete
+
+* Sift through Text with Regular Expressions Incomplete
+
+* Find Numbers with Regular Expressions Incomplete
+
+* Find Whitespace with Regular Expressions Incomplete
+
+* Invert Regular Expression Matches with JavaScript
+
+
+### Object Oriented and Functional Programming
+
+* Declare JavaScript Objects as Variables Incomplete
+
+* Construct JavaScript Objects with Functions Incomplete
+
+* Make Instances of Objects with a Constructor Function Incomplete
+
+* Make Unique Objects by Passing Parameters to our Constructor Incomplete
+
+* Make Object Properties Private Incomplete
+
+* Iterate over Arrays with .map Incomplete
+
+* Condense arrays with .reduce Incomplete
+
+* Filter Arrays with .filter Incomplete
+
+* Sort Arrays with .sort Incomplete
+
+* Reverse Arrays with .reverse Incomplete
+
+* Concatenate Arrays with .concat Incomplete
+
+* Split Strings with .split Incomplete
+
+* Join Strings with .join
+
+
+### Basic Algorithm Scripting
+
+* Get Set for our Algorithm Challenges Incomplete
+
+* Reverse a String Incomplete   *
+
+* Factorialize a Number Incomplete   *
+
+* Check for Palindromes Incomplete   *
+
+* Find the Longest Word in a String Incomplete   *
+
+* Title Case a Sentence Incomplete   *
+
+* Return Largest Numbers in Arrays Incomplete   *
+
+* Confirm the Ending Incomplete   *
+
+* Repeat a string repeat a string Incomplete   *
+
+* Truncate a string Incomplete   *
+
+* Chunky Monkey Incomplete   *
+
+* Slasher Flick Incomplete   *
+
+* Mutations Incomplete   *
+
+* Falsy Bouncer Incomplete   *
+
+* Seek and Destroy Incomplete   *
+
+* Where do I belong Incomplete   *
+
+* Caesars Cipher Incomplete   *
+
+
+### JSON APIs and Ajax
+
+* Trigger Click Events with jQuery Incomplete
+
+* Change Text with Click Events Incomplete
+
+* Get JSON with the jQuery getJSON Method Incomplete
+
+* Convert JSON Data to HTML Incomplete
+
+* Render Images from Data Sources Incomplete
+
+* Prefilter JSON Incomplete
+
+* Get Geo-location Data Incomplete
+
+
+### Intermediate Front End Development Projects
+
+* Build a Random Quote Machine Incomplete   *
+
+* Show the Local Weather Incomplete   *
+
+* Build a Wikipedia Viewer Incomplete   *
+
+* Use the Twitch.tv JSON API Incomplete   *
+
+
+### Intermediate Algorithm Scripting
+
+* Sum All Numbers in a Range Incomplete   *
+
+* Diff Two Arrays Incomplete   *
+
+* Roman Numeral Converter Incomplete   *
+
+* Wherefore art thou Incomplete   *
+
+* Search and Replace Incomplete   *
+
+* Pig Latin Incomplete   *
+
+* DNA Pairing Incomplete   *
+
+* Missing letters Incomplete   *
+
+* Boo who Incomplete   *
+
+* Sorted Union Incomplete   *
+
+* Convert HTML Entities Incomplete   *
+
+* Spinal Tap Case Incomplete   *
+
+* Sum All Odd Fibonacci Numbers Incomplete   *
+
+* Sum All Primes Incomplete   *
+
+* Smallest Common Multiple Incomplete   *
+
+* Finders Keepers Incomplete   *
+
+* Drop it Incomplete   *
+
+* Steamroller Incomplete   *
+
+* Binary Agents Incomplete   *
+
+* Everything Be True Incomplete   *
+
+* Arguments Optional Incomplete   *
+
+
+### Advanced Algorithm Scripting
+
+* Validate US Telephone Numbers Incomplete
+
+* Record Collection Incomplete
+
+* Symmetric Difference Incomplete
+
+* Exact Change Incomplete
+
+* Inventory Update Incomplete
+
+* No repeats please Incomplete
+
+* Make a Person Incomplete
+
+* Map the Debris Incomplete
+
+* Pairwise Incomplete
+
+
+### Advanced Front End Development Projects
+
+* Build a JavaScript Calculator Incomplete   *
+
+* Build a Pomodoro Clock Incomplete   *
+
+* Build a Tic Tac Toe Game Incomplete   *
+
+* Build a Simon Game Incomplete   *
+
+
+
+## Data Visualization Certification
+
+### Sass
+### React
+
+### React Projects
+
+* Build a Markdown Previewer Incomplete   *
+
+* Build a Camper Leaderboard Incomplete   *
+
+* Build a Recipe Box Incomplete   *
+
+* Build the Game of Life Incomplete   *
+
+* Build a Roguelike Dungeon Crawler Game Incomplete   *
+
+
+### D3
+
+
+### Data Visualization Projects
+
+* Visualize Data with a Bar Chart Incomplete   *
+
+* Visualize Data with a Scatterplot Graph Incomplete   *
+
+* Visualize Data with a Heat Map Incomplete   *
+
+* Show National Contiguity with a Force Directed Graph Incomplete   *
+
+* Map Data Across the Globe Incomplete   *
+
+
+
+## Back End Development Certification
+
+### Automated Testing and Debugging
+
+* Use the JavaScript Console Incomplete
+
+* Using typeof Incomplete
+
+
+### Node.js and Express.js
+
+* Manage Packages with npm Incomplete
+
+* Start a Node.js Server Incomplete
+
+* Continue working with Node.js Servers Incomplete
+
+* Finish working with Node.js Servers Incomplete
+
+* Build Web Apps with Express.js Incomplete
+
+
+### Git
+
+* Save your Code Revisions Forever with Git Incomplete
+
+
+### MongoDB
+
+* Store Data in MongoDB Incomplete
+
+
+### API Projects
+
+* Get Set for our API Development Projects Incomplete
+
+* Timestamp Microservice Incomplete   *
+
+* Request Header Parser Microservice Incomplete   *
+
+* URL Shortener Microservice Incomplete   *
+
+* Image Search Abstraction Layer Incomplete   *
+
+* File Metadata Microservice Incomplete   *
+
+
+### Dynamic Web Application Projects
+
+* Get Set for our Dynamic Web Application Projects Incomplete
+
+* Build a Voting App Incomplete   *
+
+* Build a Nightlife Coordination App Incomplete   *
+
+* Chart the Stock Market Incomplete   *
+
+* Manage a Book Trading Club Incomplete   *
+
+* Build a Pinterest Clone Incomplete   *
