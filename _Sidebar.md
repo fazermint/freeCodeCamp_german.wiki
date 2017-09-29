@@ -4,21 +4,21 @@
 
 * [[Say Hello to HTML Elements|HTML Elemente]]
 
-* [Headline with the h2 Element Incomplete]
+* [[Headline with the h2 Element|Headline h2-Element]]
 
-* [Inform with the Paragraph Element Incomplete]
+* [[Inform with the Paragraph Element|Absatz mit p-Element]]
 
-* [Uncomment HTML Incomplete]
+* [[Uncomment HTML|Kommentierungen löschen]]
 
-* Comment out HTML Incomplete
+* [[Comment out HTML|Kommentierungen einfügen]]
 
-* Fill in the Blank with Placeholder Text Incomplete
+* [[Fill in the Blank with Placeholder Text|Fülltext]]
 
-* Delete HTML Elements Incomplete
+* [[Delete HTML Elements|HTML Element löschen]]
 
-* Change the Color of Text Incomplete
+* [[Change the Color of Text|Textfarbe ändern]]
 
-* Use CSS Selectors to Style Elements Incomplete
+* [[Use CSS Selectors to Style Elements|Verwendung von CSS-Selektor und Style-Element]]
 
 * Use a CSS Class to Style an Element Incomplete
 
