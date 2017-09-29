@@ -28,9 +28,9 @@
 
 * Set the Font Family of an Element Incomplete
 
-* - Import a Google Font Incomplete
+* Import a Google Font Incomplete
 
-* - Specify How Fonts Should Degrade Incomplete
+* Specify How Fonts Should Degrade Incomplete
 
 * Add Images to your Website Incomplete
 
