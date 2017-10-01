@@ -34,9 +34,9 @@
 
 * [[Add Images to your Website|Bilder einfügen]]
 
-* Size your Images Incomplete
+* [[Size your Images|Bildgrößen definieren]]
 
-* Add Borders Around your Elements Incomplete
+* [[Add Borders Around your Elements|Elemente einrahmen]]
 
 * Add Rounded Corners with a Border Radius Incomplete
 
