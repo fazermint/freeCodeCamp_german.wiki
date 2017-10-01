@@ -20,19 +20,19 @@
 
 * [[Use CSS Selectors to Style Elements|Verwendung von CSS-Selektor und Style-Element]]
 
-* Use a CSS Class to Style an Element Incomplete
+* [[Use a CSS Class to Style an Element|Verwendung von CSS-Classen zur Gestaltung der HTML-Elemente]]
 
-* Style Multiple Elements with a CSS Class Incomplete
+* [[Style Multiple Elements with a CSS Class|Mehreren HTML-Elementen mit Hilfe der CSS-Klasse den selben Stil zuweisen ]]
 
-* Change the Font Size of an Element Incomplete
+* [[Change the Font Size of an Element|Schriftgröße ändern]]
 
-* Set the Font Family of an Element Incomplete
+* [[Set the Font Family of an Element|Schriftarten zuweisen]]
 
-* Import a Google Font Incomplete
+* [[Import a Google Font|Eine Google-Schrift importieren]]
 
-* Specify How Fonts Should Degrade Incomplete
+* [[Specify How Fonts Should Degrade|Alternative Schriften]]
 
-* Add Images to your Website Incomplete
+* [[Add Images to your Website|Bilder einfügen]]
 
 * Size your Images Incomplete
 
