@@ -13,7 +13,7 @@ Bei der Kurzschreibweise werden die zwei Stellen auf eine reduziert, d.h. aus `#
     color: #F0F;
   }
   .cyan-text {
-    color: 	#0FF;
+    color: #0FF;
   }
   .green-text {
     color: #0F0;
