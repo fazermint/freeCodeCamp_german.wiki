@@ -38,25 +38,25 @@
 
 * [[Add Borders Around your Elements|Elemente einrahmen]]
 
-* Add Rounded Corners with a Border Radius Incomplete
+* [[Add Rounded Corners with a Border Radius|Ecken abrunden]]
 
-* Make Circular Images with a Border Radius Incomplete
+* [[Make Circular Images with a Border Radius|Runde Bilder erstellen]]
 
-* Link to External Pages with Anchor Elements Incomplete
+* [[Link to External Pages with Anchor Elements|Verlinkung zu externen Seiten]]
 
-* Nest an Anchor Element within a Paragraph Incomplete
+* [[Nest an Anchor Element within a Paragraph|Verschachteln von Anker-Elementen ]]
 
-* Make Dead Links using the Hash Symbol Incomplete
+* [[Make Dead Links using the Hash Symbol|Tote Links]]
 
-* Turn an Image into a Link Incomplete
+* [[Turn an Image into a Link|Bild als Link]]
 
-* Create a Bulleted Unordered List Incomplete
+* [[Create a Bulleted Unordered List|Ungeordnete Listen]]
 
-* Create an Ordered List Incomplete
+* [[Create an Ordered List|Geordnete Listen]]
 
-* Create a Text Field Incomplete
+* [[Create a Text Field|Das Textfeld]]
 
-* Add Placeholder Text to a Text Field Incomplete
+* [[Add Placeholder Text to a Text Field|Platzhalter für Textfelder]]
 
 * Create a Form Element Incomplete
 
