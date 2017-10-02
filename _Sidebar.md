@@ -58,25 +58,25 @@
 
 * [[Add Placeholder Text to a Text Field|Platzhalter für Textfelder]]
 
-* Create a Form Element Incomplete
+* [[Create a Form Element|Formulare]]
 
-* Add a Submit Button to a Form Incomplete
+* [[Add a Submit Button to a Form|Der Senden-Button]]
 
-* Use HTML5 to Require a Field Incomplete
+* [[Use HTML5 to Require a Field|Pflichtfelder mit HTML5]]
 
-* Create a Set of Radio Buttons Incomplete
+* [[Create a Set of Radio Buttons|Auswahlfelder]]
 
-* Create a Set of Checkboxes Incomplete
+* [[Create a Set of Checkboxes|Kontrollfelder]]
 
-* Check Radio Buttons and Checkboxes by Default Incomplete
+* [[Check Radio Buttons and Checkboxes by Default|Vorausgewählte Auswahl- und Kontrollfelder]]
 
-* Nest Many Elements within a Single Div Element Incomplete
+* [[Nest Many Elements within a Single Div Element|Verschacheln mit dem DIV-Element]]
 
-* Give a Background Color to a Div Element Incomplete
+* [[Give a Background Color to a Div Element|Hintergrundfarbe]]
 
-* Set the ID of an Element Incomplete
+* [[Set the ID of an Element|Element ID]]
 
-* Use an ID Attribute to Style an Element Incomplete
+* [[Use an ID Attribute to Style an Element|Gestaltung von Elementen mittels ID]]
 
 * Adjusting the Padding of an Element Incomplete
 
