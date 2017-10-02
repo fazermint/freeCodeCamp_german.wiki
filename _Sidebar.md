@@ -78,43 +78,43 @@
 
 * [[Use an ID Attribute to Style an Element|Gestaltung von Elementen mittels ID]]
 
-* Adjusting the Padding of an Element Incomplete
+* [[Adjusting the Padding of an Element|Den Innenraum eines Elements anpassen]]
 
-* Adjust the Margin of an Element Incomplete
+* [[Adjust the Margin of an Element|Den Außenabstand eines Elements anpassen]]
 
-* Add a Negative Margin to an Element Incomplete
+* [[Add a Negative Margin to an Element|Negativer Außenabstand]]
 
-* Add Different Padding to Each Side of an Element Incomplete
+* [[Add Different Padding to Each Side of an Element|Unterschiedlicher Innenraum]]
 
-* Add Different Margins to Each Side of an Element Incomplete
+* [[Add Different Margins to Each Side of an Element|Unterschiedlicher Außenabstand]]
 
-* Use Clockwise Notation to Specify the Padding of an Element Incomplete
+* [[Use Clockwise Notation to Specify the Padding of an Element|Kurzschreibweise für Innenraum]]
 
-* Use Clockwise Notation to Specify the Margin of an Element Incomplete
+* [[Use Clockwise Notation to Specify the Margin of an Element|Kurzschreibweise für Außenabstand]]
 
-* Style the HTML Body Element Incomplete
+* [[Style the HTML Body Element|Gestaltung des body-Elements]]
 
-* Inherit Styles from the Body Element Incomplete
+* [[Inherit Styles from the Body Element|Stilvererbung vom body-Element]]
 
-* Prioritize One Style Over Another Incomplete
+* [[Prioritize One Style Over Another|Priorisierung von Stilzuweisungen]]
 
-* Override Styles in Subsequent CSS Incomplete
+* [[Override Styles in Subsequent CSS|Stile mit nachfolgendem CSS überschreiben]]
 
-* Override Class Declarations by Styling ID Attributes Incomplete
+* [[Override Class Declarations by Styling ID Attributes|Stile mit ID überschreiben]]
 
-* Override Class Declarations with Inline Styles Incomplete
+* [[Override Class Declarations with Inline Styles|Stile mit inline Style überschreiben]]
 
-* Override All Other Styles by using Important Incomplete
+* [[Override All Other Styles by using Important|Stile mit !important überschreiben]]
 
-* Use Hex Code for Specific Colors Incomplete
+* [[Use Hex Code for Specific Colors|Farben in Hex Code]]
 
-* Use Hex Code to Mix Colors Incomplete
+* [[Use Hex Code to Mix Colors|Farben mischen mit Hex Code]]
 
-* Use Abbreviated Hex Code Incomplete
+* [[Use Abbreviated Hex Code|Kurzschreibweise für Hex Code]]
 
-* Use RGB values to Color Elements Incomplete
+* [[Use RGB values to Color Elements|Farben in RGB]]
 
-* Use RGB to Mix Colors Incomplete
+* [[Use RGB to Mix Colors|Farben mischen mit RGB]]
 
 
 ### Responsive Design with Bootstrap
