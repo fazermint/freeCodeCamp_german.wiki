@@ -3,6 +3,8 @@ Genau wie im Hex Code kann man einfach Farben selbst zusammen mischen, indem man
 
 ### Lösung:
 
+```html
+
 <style>
   .red-text {
     color: rgb(255, 0, 0);
