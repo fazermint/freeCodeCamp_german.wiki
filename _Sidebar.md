@@ -472,13 +472,11 @@
 
 ### Basic Algorithm Scripting
 
-* Get Set for our Algorithm Challenges Incomplete
+* [[Reverse a String Incomplete|Strings invertieren]]  *
 
-* Reverse a String Incomplete   *
+* [[Factorialize a Number|Fakultät einer Zahl berechnen]]  *
 
-* Factorialize a Number Incomplete   *
-
-* Check for Palindromes Incomplete   *
+* [[Check for Palindromes|Palindrome finden/überprüfen]]  *
 
 * Find the Longest Word in a String Incomplete   *
 
