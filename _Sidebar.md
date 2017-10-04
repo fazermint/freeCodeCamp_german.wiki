@@ -478,17 +478,17 @@
 
 * [[Check for Palindromes|Palindrome finden/überprüfen]]  *
 
-* Find the Longest Word in a String Incomplete   *
+* [[Find the Longest Word in a String|Das längste Wort in einem String finden]]  *
 
-* Title Case a Sentence Incomplete   *
+* [[Title Case a Sentence|Großbuchstaben am Wortanfang]]  *
 
-* Return Largest Numbers in Arrays Incomplete   *
+* [[Return Largest Numbers in Arrays|Höchster Wert in einem Array]]  *
 
-* Confirm the Ending Incomplete   *
+* [[Confirm the Ending|Das Ende überprüfen]]  *
 
-* Repeat a string repeat a string Incomplete   *
+* [[Repeat a string repeat a string|Einen String wiederholen einen String wiederholen]]  *
 
-* Truncate a string Incomplete   *
+* [[Truncate a string|Einen String verkürzen]]  *
 
 * Chunky Monkey Incomplete   *
 
