@@ -490,11 +490,11 @@
 
 * [[Truncate a string|Einen String verkürzen]]  *
 
-* Chunky Monkey Incomplete   *
+* [[Chunky Monkey|Stückeln und gruppieren]]  *
 
-* Slasher Flick Incomplete   *
+* [[Slasher Flick|Abgeschnipselt]]  *
 
-* Mutations Incomplete   *
+* [[Mutations|Mutationen]]  *
 
 * Falsy Bouncer Incomplete   *
 
