@@ -498,7 +498,7 @@
 
 * [[Falsy Bouncer|Der 'falsy' Rausschmeißer]]  *
 
-* [[Seek and Destroy|Suche & Zerstöre]]  *
+* [[Seek and Destroy|Suche und Zerstöre]]  *
 
 * [[Where do I belong|Wo gehöre ich hin]]  *
 
