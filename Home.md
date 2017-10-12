@@ -7,3 +7,5 @@ Aktuell stehe ich recht am Anfang ... ich hoffe, dass sich mit der Zeit die Seit
 Der erster Teil **HTML5 und CSS** ist komplett.  
 
 Der Bereich **Basic Algorithm Scripting** ist komplett.
+
+Der Bereich **JSON APIs and Ajax** ist komplett.
