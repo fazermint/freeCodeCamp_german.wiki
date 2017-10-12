@@ -496,13 +496,13 @@
 
 * [[Mutations|Mutationen]]  *
 
-* Falsy Bouncer Incomplete   *
+* [[Falsy Bouncer|Der 'falsy' Rausschmeißer]]  *
 
-* Seek and Destroy Incomplete   *
+* [[Seek and Destroy|Suche & Zerstöre]]  *
 
-* Where do I belong Incomplete   *
+* [[Where do I belong|Wo gehöre ich hin]]  *
 
-* Caesars Cipher Incomplete   *
+* [[Caesars Cipher|Cäsars Verschlüsselung]]  *
 
 
 ### JSON APIs and Ajax
