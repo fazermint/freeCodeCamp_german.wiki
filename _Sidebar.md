@@ -507,19 +507,19 @@
 
 ### JSON APIs and Ajax
 
-* Trigger Click Events with jQuery Incomplete
+* [[Trigger Click Events with jQuery|'Click Events' mit jQuery auslösen]]
 
-* Change Text with Click Events Incomplete
+* [[Change Text with Click Events|Text mit 'Click Events' ändern]]
 
-* Get JSON with the jQuery getJSON Method Incomplete
+* [[Get JSON with the jQuery getJSON Method|JSON mit der getJSON-Funktion von jQuery erhalten]]
 
-* Convert JSON Data to HTML Incomplete
+* [[Convert JSON Data to HTML|Daten aus JSON in HTML konvertieren]]
 
-* Render Images from Data Sources Incomplete
+* [[Render Images from Data Sources|Bilder aus der Datenquelle darstellen]]
 
-* Prefilter JSON Incomplete
+* [[Prefilter JSON|JSON vorfiltern]]
 
-* Get Geo-location Data Incomplete
+* [[Get Geo-location Data|Ortsbezogene Daten erhalten]]
 
 
 ### Intermediate Front End Development Projects
