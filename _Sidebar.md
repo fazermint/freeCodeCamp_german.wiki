@@ -184,41 +184,41 @@
 
 ### jQuery
 
-* Learn how Script Tags and Document Ready Work Incomplete
+* [[Learn how Script Tags and Document Ready Work|So funktionieren 'Script-Tags' und 'Document Ready']]
 
-* Target HTML Elements with Selectors Using jQuery Incomplete
+* [[Target HTML Elements with Selectors Using jQuery|HTML Elemente über den Selektor mit jQuery auswählen]]
 
-* Target Elements by Class Using jQuery Incomplete
+* [[Target Elements by Class Using jQuery|HTML Elemente über die 'Class' ansprechen]]
 
-* Target Elements by ID Using jQuery Incomplete
+* [[Target Elements by ID Using jQuery|HTML Elemente über die 'ID' ansprechen]]
 
-* Delete your jQuery Functions Incomplete
+* [[Delete your jQuery Functions|jQuery Funktionen löschen]]
 
-* Target the same element with multiple jQuery Selectors Incomplete
+* [[Target the same element with multiple jQuery Selectors|Das selbe Element mit unterschiedlichen Selektoren ansprechen]]
 
-* Remove Classes from an element with jQuery Incomplete
+* [[Remove Classes from an element with jQuery|Klassen aus Elementen mit jQuery entfernen]]
 
-* Change the CSS of an Element Using jQuery Incomplete
+* [[Change the CSS of an Element Using jQuery|CSS über jQuery ändern]]
 
-* Disable an Element Using jQuery Incomplete
+* [[Disable an Element Using jQuery|Elemente mit jQuery deaktivieren]]
 
-* Change Text Inside an Element Using jQuery Incomplete
+* [[Change Text Inside an Element Using jQuery|Text innerhalb eines Elements mit jQuery ändern]]
 
-* Remove an Element Using jQuery Incomplete
+* [[Remove an Element Using jQuery|Elemente mit jQuery entfernen]]
 
-* Use appendTo to Move Elements with jQuery Incomplete
+* [[Use appendTo to Move Elements with jQuery|Elemente mit 'appendTo' und jQuery bewegen]]
 
-* Clone an Element Using jQuery Incomplete
+* [[Clone an Element Using jQuery|Elemente mit jQuery kopieren]]
 
-* Target the Parent of an Element Using jQuery Incomplete
+* [[Target the Parent of an Element Using jQuery|Das Eltern-Element mit jQuery ansprechen]]
 
-* Target the Children of an Element Using jQuery Incomplete
+* [[Target the Children of an Element Using jQuery|Kind-Elemente mit jQuery ansprechen]]
 
-* Target a Specific Child of an Element Using jQuery Incomplete
+* [[Target a Specific Child of an Element Using jQuery|Ausgewählte Kind-Elemente mit jQuery ansprechen]]
 
-* Target Even Numbered Elements Using jQuery Incomplete
+* [[Target Even Numbered Elements Using jQuery|Geradzahlige Elemente mit jQuery ansprechen]]
 
-* Use jQuery to Modify the Entire Page Incomplete
+* [[Use jQuery to Modify the Entire Page|Die gesamte Seite mit jQuery ansprechen]]
 
 
 ### Basic Front End Development Projects
