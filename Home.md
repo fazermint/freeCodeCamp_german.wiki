@@ -9,3 +9,5 @@ Der erster Teil **HTML5 und CSS** ist komplett.
 Der Bereich **Basic Algorithm Scripting** ist komplett.
 
 Der Bereich **JSON APIs and Ajax** ist komplett.
+
+Der Bereich **jQuery** ist komplett.
