@@ -232,35 +232,35 @@
 
 ### Basic JavaScript
 
-* Comment your JavaScript Code Incomplete
+* [[Comment your JavaScript Code|Kommentierungen in Javascript]]
 
-* Declare JavaScript Variables Incomplete
+* [[Declare JavaScript Variables|Variablen in Javascript deklarieren]]
 
-* Storing Values with the Assignment Operator Incomplete
+* [[Storing Values with the Assignment Operator|Werte in Variablen speichern]]
 
-* Initializing Variables with the Assignment Operator Incomplete
+* [[Initializing Variables with the Assignment Operator|Variablen initialisieren]]
 
-* Understanding Uninitialized Variables Incomplete
+* [[Understanding Uninitialized Variables|Nicht initiierte Variablen verstehen]]
 
-* Understanding Case Sensitivity in Variables Incomplete
+* [[Understanding Case Sensitivity in Variables|Groß- und Kleinschreibung von Variablen]]
 
-* Add Two Numbers with JavaScript Incomplete
+* [[Add Two Numbers with JavaScript|Addieren in JavaScript]]
 
-* Subtract One Number from Another with JavaScript Incomplete
+* [[Subtract One Number from Another with JavaScript|Subtrahieren in JavaScript]]
 
-* Multiply Two Numbers with JavaScript Incomplete
+* [[Multiply Two Numbers with JavaScript|Multiplizieren mit JavaScript]]
 
-* Divide One Number by Another with JavaScript Incomplete
+* [[Divide One Number by Another with JavaScript|Dividieren in JavaScript]]
 
-* Increment a Number with JavaScript Incomplete
+* [[Increment a Number with JavaScript|Zahlen erhöhen, bzw. inkrementieren in JavaScript]]
 
-* Decrement a Number with JavaScript Incomplete
+* [[Decrement a Number with JavaScript|Zahlen verringern, bzw. dekrementieren in JavaScript]]
 
-* Create Decimal Numbers with JavaScript Incomplete
+* [[Create Decimal Numbers with JavaScript|Dezimalzahlen in JavaScript]]
 
-* Multiply Two Decimals with JavaScript Incomplete
+* [[Multiply Two Decimals with JavaScript|Zwei Dezimalzahlen multiplizieren]]
 
-* Divide one Decimal by Another with JavaScript Incomplete
+* [[Divide one Decimal by Another with JavaScript|Zwei Dezimalzahlen teilen]]
 
 * Finding a Remainder in JavaScript Incomplete
 
