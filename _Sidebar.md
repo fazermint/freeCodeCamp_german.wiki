@@ -262,35 +262,35 @@
 
 * [[Divide one Decimal by Another with JavaScript|Zwei Dezimalzahlen teilen]]
 
-* Finding a Remainder in JavaScript Incomplete
+* [[Finding a Remainder in JavaScript|Einen 'Rest' mit JavaScript finden]]
 
-* Compound Assignment With Augmented Addition Incomplete
+* [[Compound Assignment With Augmented Addition|Verkürzte Schreibweise bei der erweiterten Addition]]
 
-* Compound Assignment With Augmented Subtraction Incomplete
+* [[Compound Assignment With Augmented Subtraction|Verkürzte Schreibweise bei der erweiterten Subtraktion]]
 
-* Compound Assignment With Augmented Multiplication Incomplete
+* [[Compound Assignment With Augmented Multiplication|Verkürzte Schreibweise bei der erweiterten Multiplikation]]
 
-* Compound Assignment With Augmented Division Incomplete
+* [[Compound Assignment With Augmented Division|Verkürzte Schreibweise bei der erweiterten Division]]
 
-* Convert Celsius to Fahrenheit Incomplete
+* [[Convert Celsius to Fahrenheit|Celsius in Fahrenheit umrechnen]]
 
-* Declare String Variables Incomplete
+* [[Declare String Variables|String-Variable deklarieren]]
 
-* Escaping Literal Quotes in Strings Incomplete
+* [[Escaping Literal Quotes in Strings|Anführungszeichen in Strings entgehen]]
 
-* Quoting Strings with Single Quotes Incomplete
+* [[Quoting Strings with Single Quotes|Strings mit einfachen Anführungszeichen verwenden]]
 
-* Escape Sequences in Strings Incomplete
+* [[Escape Sequences in Strings|Bestimmte Zeichenabfolgen in Strings entgehen]]
 
-* Concatenating Strings with Plus Operator Incomplete
+* [[Concatenating Strings with Plus Operator|Strings mit dem Plus Operator verbinden]]
 
-* Concatenating Strings with the Plus Equals Operator Incomplete
+* [[Concatenating Strings with the Plus Equals Operator|Verkettung von Strings mit dem PlusGleich-Operator]]
 
-* Constructing Strings with Variables Incomplete
+* [[Constructing Strings with Variables|Strings mit Variablen konstruieren]]
 
-* Appending Variables to Strings Incomplete
+* [[Appending Variables to Strings|Variable an Strings anhängen]]
 
-* Find the Length of a String Incomplete
+* [[Find the Length of a String|Die Länge eines Strings bekommen]]
 
 * Use Bracket Notation to Find the First Character in a String Incomplete
 
