@@ -545,7 +545,7 @@
 
 * Search and Replace Incomplete   *
 
-* Pig Latin Incomplete   *
+* [[Pig Latin|Pig Latin]]
 
 * DNA Pairing Incomplete   *
 
