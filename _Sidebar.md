@@ -537,17 +537,17 @@
 
 * Sum All Numbers in a Range Incomplete   *
 
-* Diff Two Arrays Incomplete   *
+* [[Diff Two Arrays Incomplete|Zwei Array nach gleichen Inhalten überprüfen]]  *
 
 * Roman Numeral Converter Incomplete   *
 
 * Wherefore art thou Incomplete   *
 
-* Search and Replace Incomplete   *
+* [[Search and Replace|Suchen und Ersetzen]]  *
 
-* [[Pig Latin|Pig Latin]]
+* [[Pig Latin|Pig Latin]]  *
 
-* DNA Pairing Incomplete   *
+* [[DNA Pairing|DNA Pairing]]  *
 
 * Missing letters Incomplete   *
 
