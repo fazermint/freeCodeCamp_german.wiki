@@ -555,7 +555,7 @@
 
 * Sorted Union Incomplete   *
 
-* Convert HTML Entities Incomplete   *
+* [[Convert HTML Entities|HTML Entitäten konvertieren]]  *
 
 * Spinal Tap Case Incomplete   *
 
